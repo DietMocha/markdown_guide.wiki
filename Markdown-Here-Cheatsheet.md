@@ -1,10 +1,6 @@
 This is intended as a quick reference and showcase. For more complete info, see John Gruber's original spec and the Github-flavored Markdown info page.
 
-This cheatsheet is specifically Markdown Here's version of Github-flavored Markdown. This differs slightly in styling and syntax from what Github uses, so what you see below might vary a little from what you get in a Markdown Here email, but it should be pretty close.
-
-You can play around with Markdown on our live demo page.
-
-(If you're not a Markdown Here user, check out the Markdown Cheatsheet that is not specific to MDH. But, really, you should also use Markdown Here, because it's awesome. http://markdown-here.com)
+Note that there is also a Cheatsheet specific to Markdown Here if that's what you're looking for. You can also check out more Markdown tools.
 
 Table of Contents
 Headers
@@ -19,7 +15,6 @@ Inline HTML
 Horizontal Rule
 Line Breaks
 YouTube Videos
-TeX Mathematical Formulae
 
 Headers
 # H1
@@ -63,14 +58,20 @@ Combined emphasis with asterisks and underscores.
 Strikethrough uses two tildes. Scratch this.
 
 Lists
+(In this example, leading and trailing spaces are shown with with dots: ⋅)
+
 1. First ordered list item
 2. Another item
-  * Unordered sub-list. 
+⋅⋅* Unordered sub-list. 
 1. Actual numbers don't matter, just that it's a number
-  1. Ordered sub-list
-4. And another item.  
-   
-   Some text that should be aligned with the above item.
+⋅⋅1. Ordered sub-list
+4. And another item.
+
+⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
+
+⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
+⋅⋅⋅Note that this line is separate, but within the same paragraph.⋅⋅
+⋅⋅⋅(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
 
 * Unordered list can use asterisks
 - Or minuses
@@ -84,7 +85,11 @@ Ordered sub-list
 
 And another item.
 
-Some text that should be aligned with the above item.
+You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
+
+To have a line break without a paragraph, you will need to use two trailing spaces.
+Note that this line is separate, but within the same paragraph.
+(This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
 
 Unordered list can use asterisks
 Or minuses
@@ -94,11 +99,15 @@ There are two ways to create links.
 
 [I'm an inline-style link](https://www.google.com)
 
+[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+
 [I'm a reference-style link][Arbitrary case-insensitive reference text]
+
+[I'm a relative reference to a repository file](../blob/master/LICENSE)
 
 [You can use numbers for reference-style link definitions][1]
 
-Or leave it empty and use the [link text itself]
+Or leave it empty and use the [link text itself].
 
 URLs and URLs in angle brackets will automatically get turned into links. 
 http://www.example.com or <http://www.example.com> and sometimes 
@@ -111,11 +120,15 @@ Some text to show that the reference links can follow later.
 [link text itself]: http://www.reddit.com
 I'm an inline-style link
 
+I'm an inline-style link with title
+
 I'm a reference-style link
+
+I'm a relative reference to a repository file
 
 You can use numbers for reference-style link definitions
 
-Or leave it empty and use the link text itself
+Or leave it empty and use the link text itself.
 
 URLs and URLs in angle brackets will automatically get turned into links. http://www.example.com or http://www.example.com and sometimes example.com (but not on Github, for example).
 
@@ -138,7 +151,7 @@ Inline-style: alt text
 Reference-style: alt text
 
 Code and Syntax Highlighting
-Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, many renderers -- like Github's and Markdown Here -- support syntax highlighting. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers); to see the complete list, and how to write the language names, see the highlight.js demo page.
+Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, many renderers -- like Github's and Markdown Here -- support syntax highlighting. Which languages are supported and how those language names should be written will vary from renderer to renderer. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers); to see the complete list, and how to write the language names, see the highlight.js demo page.
 
 Inline `code` has `back-ticks around` it.
 Inline code has back-ticks around it.
@@ -165,8 +178,6 @@ s = "Python syntax highlighting"
 print s
 No language indicated, so no syntax highlighting in Markdown Here (varies on Github). 
 But let's throw in a <b>tag</b>.
-Again, to see what languages are available for highlighting, and how to write those language names, see the highlight.js demo page.
-
 Tables
 Tables aren't part of the core Markdown spec, but they are part of GFM and Markdown Here supports them. They are an easy way of adding tables to your email -- a task that would otherwise require copy-pasting from another application.
 
@@ -178,7 +189,9 @@ Colons can be used to align columns.
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
-The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. You can also use inline Markdown.
+There must be at least 3 dashes separating each header cell.
+The outer pipes (|) are optional, and you don't need to make the 
+raw Markdown line up prettily. You can also use inline Markdown.
 
 Markdown | Less | Pretty
 --- | --- | ---
@@ -190,7 +203,7 @@ Tables	Are	Cool
 col 3 is	right-aligned	$1600
 col 2 is	centered	$12
 zebra stripes	are neat	$1
-The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. You can also use inline Markdown.
+There must be at least 3 dashes separating each header cell. The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. You can also use inline Markdown.
 
 Markdown	Less	Pretty
 Still	renders	nicely
@@ -273,12 +286,4 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 Or, in pure Markdown, but losing the image sizing and border:
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
-TeX Mathematical Formulae
-A full description of TeX math symbols is beyond the scope of this cheatsheet. Here's a good reference, and you can try stuff out on CodeCogs. You can also play with formulae in the Markdown Here options page.
-
-Here are some examples to try out:
-
-$-b \pm \sqrt{b^2 - 4ac} \over 2a$
-$x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}$
-$\forall x \in X, \quad \exists y \leq \epsilon$
-The beginning and ending dollar signs ($) are the delimiters for the TeX markup.
+Referencing a bug by #bugID in your git commit links it to the slip. For example #1.
